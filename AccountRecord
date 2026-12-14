@@ -9,3 +9,12 @@ Food Delivery App
 •	Implemented features like search, filtering, and a cart system with TailwindCSS for styling and Redux for state management.
 •	GithubLink
 
+Dermatoglyphics-Based Personality and Learning Analysis | Source Code
+ Tech Stack: Python, CNN, React.js.
+– Implemented image processing and CNN-based machine learning techniques to accurately classify
+fingerprints and derive intelligence insights.
+– Developed a React-based user interface for generating and displaying personalized reports, enhancing user
+accessibility and engagement.
+– Optimized data preprocessing workflows to improve fingerprint classification accuracy by leveraging
+advanced feature extraction methods
+
